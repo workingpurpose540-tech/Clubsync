@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix ClubSync",
+  "description": "Shared coordination workspace for college clubs to manage events, tasks, deadlines, team responsibilities, and blockers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
